@@ -1,1 +1,1 @@
-Welcome to the restaurant-dev wiki!
+Örnek proje için 
